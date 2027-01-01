@@ -14,7 +14,7 @@
     "release": "auto-changelog-plus"
   },
   "dependencies": {
-    "@actions/core": "^3.0.0",
+    "@actions/core": "^3.0.1",
     "semver": "^7.7.4",
     "tar": "^7.5.13",
     "yaml": "^2.8.3"
