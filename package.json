@@ -16,7 +16,7 @@
   "dependencies": {
     "@actions/core": "^3.0.0",
     "semver": "^7.7.4",
-    "tar": "^7.5.13",
+    "tar": "^8.2.3",
     "yaml": "^2.8.3"
   },
   "devDependencies": {
